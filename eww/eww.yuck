@@ -1,4 +1,4 @@
-(include "./switcher.yuck")
-(include "./weather.yuck")
+(include "./switch_profile/switcher.yuck")
+(include "./weather/weather.yuck")
 (include "./system_monitor/system_monitor.yuck")
 (include "./calendar/calendar.yuck")

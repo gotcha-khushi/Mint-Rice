@@ -16,7 +16,7 @@
 
 (defwindow system_monitor
   :monitor 0
-  :geometry (geometry :x "60px" :y "75px" :width "380px" :height "180px" :anchor "top left")
+  :geometry (geometry :x "30px" :y "75px" :width "380px" :height "180px" :anchor "top left")
   :stacking "bg"
   :focusable false
   :windowtype "desktop"

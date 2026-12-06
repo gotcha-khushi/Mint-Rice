@@ -11,7 +11,8 @@ def format_days(days, faded_alpha):
         if index in faded_alpha:
             text = f'<span alpha="{faded_alpha[index]}">{text}</span>'
         lines.append(text)
-    return "\n".join(lines)
+    text = "\n".join(lines)
+    return text
 
 
 def calendar_text(view):

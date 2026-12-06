@@ -14,7 +14,7 @@
 
 (defwindow calendar_widget
   :monitor 0
-  :geometry (geometry :x "54px" :y "280px" :width "250px" :height "380px" :anchor "top left")
+  :geometry (geometry :x "27px" :y "280px" :width "250px" :height "380px" :anchor "top left")
   :stacking "bg"
   :focusable false
   :windowtype "desktop"

@@ -1,4 +1,4 @@
-(defpoll weather_data :interval "10m" "python3 /home/koshi/.config/widgets/eww/weather_fetch.py")
+(defpoll weather_data :interval "10m" "python3 /home/koshi/.config/widgets/eww/weather/weather_fetch.py")
 
 (defwindow weather_marquee
   :monitor 0
@@ -7,7 +7,7 @@
   :windowtype "dock"
   :wm-ignore false
 
-  (eventbox :onclick "python3 /home/koshi/.config/widgets/eww/weather_fetch.py --toggle"
+  (eventbox :onclick "python3 /home/koshi/.config/widgets/eww/weather/weather_fetch.py --toggle"
     (box :class "marquee-container" :halign "start" :valign "center"
       (label :class "marquee-text" :text weather_data))))
 
