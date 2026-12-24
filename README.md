@@ -4,9 +4,8 @@ looks like this rn planning to add more things
 
 
 ## IT CONTAINS
--A clock      
--A system activity widget
--A weather widget
--Buttons to change wallpapers
--A calander
-
+- A Clock
+- A Calander
+- System Activity Monitor
+- Weather widget
+- Buttons to change wallpaper
